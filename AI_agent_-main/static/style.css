@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    background: #f9f9f9;
+}
+h1 {
+    color: #333;
+}
+form {
+    margin-bottom: 2rem;
+}
+input {
+    padding: 0.5rem;
+    width: 300px;
+}
+button {
+    padding: 0.5rem 1rem;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+pre {
+    background: #eee;
+    padding: 1rem;
+    border-radius: 6px;
+    white-space: pre-wrap;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Task Planner</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>AI Task Planner</h1>
+
+    <form action="/plan" method="post">
+        <input type="text" name="goal" placeholder="Enter your goal..." required>
+        <button type="submit">Generate Plan</button>
+    </form>
+
+    <h2>Saved Plans</h2>
+    <ul>
+        {% for id, goal, plan, created_at in plans %}
+        <li>
+            <strong>{{ goal }}</strong> ({{ created_at }}) <br>
+            <pre>{{ plan }}</pre>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
